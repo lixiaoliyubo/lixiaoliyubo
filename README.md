@@ -70,7 +70,7 @@
 
 <br/>
 
-<!-- 底部静态波浪（内嵌仓库，不依赖外部服务） -->
-<img src="./docs/footer-wave.svg" alt="波浪分隔" width="100%" />
+<!-- 贡献网格小蛇动画（由 Actions 每日自动更新） -->
+<img src="./dist/github-contribution-grid-snake.svg" alt="贡献小蛇" width="100%" />
 
 </div>
