@@ -72,7 +72,7 @@
   <p style="margin:6px 0 0">📷 微信扫码关注「阿波技术栈」</p>
 </div>
 
-<!-- 贡献网格小蛇动画（由 Actions 每日自动更新） -->
-<img src="./dist/github-contribution-grid-snake.svg" alt="贡献小蛇" width="100%" />
+<!-- 底部渐变波浪横幅 -->
+<img src="./docs/footer-wave.svg" alt="底部波浪" width="100%" />
 
 </div>
