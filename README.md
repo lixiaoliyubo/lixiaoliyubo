@@ -70,7 +70,7 @@
 
 <br/>
 
-<!-- 底部打字机动画 -->
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=900&center=true&vCenter=true&width=600&height=60&color=07C160&lines=全栈开发+·+前端+UI+·+开源工具分享" alt="全栈开发 · 前端 UI · 开源工具分享" />
+<!-- 底部静态波浪（内嵌仓库，不依赖外部服务） -->
+<img src="./docs/footer-wave.svg" alt="波浪分隔" width="100%" />
 
 </div>
