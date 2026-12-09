@@ -26,14 +26,14 @@
 
 <br/>
 
-<!-- 统计卡片：霓虹深色主题，两栏并排 -->
+<!-- 统计卡片：国内可达镜像，两栏并排 -->
 <table>
   <tr>
     <td>
-      <img height="170" src="https://github-readme-stats.vercel.app/api?username=lixiaoliyubo&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" alt="GitHub Stats" />
+      <img height="170" src="https://github-stats.mintimate.cn/api?username=lixiaoliyubo&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" alt="GitHub Stats" />
     </td>
     <td>
-      <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=lixiaoliyubo&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" alt="Top Languages" />
+      <img height="170" src="https://github-stats.mintimate.cn/api/top-langs?username=lixiaoliyubo&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" alt="Top Languages" />
     </td>
   </tr>
 </table>
@@ -41,12 +41,7 @@
 <br/>
 
 <!-- 连续提交打卡 -->
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=lixiaoliyubo&theme=tokyonight&hide_border=true" alt="Streak" />
-
-<br/>
-
-<!-- 贡献活动图 -->
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=lixiaoliyubo&theme=react-dark&hide_border=true&area=true" alt="Activity Graph" />
+<img src="https://dev-stats.mintimate.cn/api/streak?user=lixiaoliyubo&hide_border=true" alt="Streak" />
 
 <br/>
 
@@ -74,17 +69,6 @@
 
 <br/>
 
-<!-- 源码交易平台展示区 -->
-<div>
-  <a href="https://yuandl.cn">
-    <img src="https://img.shields.io/badge/🚀 源动力-源码交易平台-FF6B35?style=for-the-badge" />
-  </a>
-  <p>精选可直接上手的源码项目 · 桌面应用 / 上位机 / 前端系统</p>
-</div>
-
-<br/>
-
-<!-- 装饰分隔线 -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,210,21,15&height=120&section=footer" />
+---
 
 </div>
