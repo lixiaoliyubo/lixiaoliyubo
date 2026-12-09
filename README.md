@@ -13,7 +13,7 @@
 
 # 👋 你好，我是阿波
 
-**`.NET / WPF 上位机开发` · `前端 UI` · `开源工具分享`**
+**`全栈开发` · `前端 UI` · `开源工具分享`**
 
 专注工业上位机软件与桌面应用开发，乐于把实用的源码和工具沉淀到这里。
 
@@ -57,9 +57,6 @@
   </a>
   <a href="https://gitee.com/lixiaoliyubo">
     <img src="https://img.shields.io/badge/Gitee-lixiaoliyubo-c71d23?style=for-the-badge&logo=gitee" />
-  </a>
-  <a href="mailto:127341626@qq.com">
-    <img src="https://img.shields.io/badge/Email-127341626@qq.com-777?style=for-the-badge&logo=gmail" />
   </a>
   <a href="https://mp.weixin.qq.com">
     <img src="https://img.shields.io/badge/公众号-阿波技术栈-07C160?style=for-the-badge&logo=wechat" />
