@@ -17,24 +17,24 @@
 
 专注工业上位机软件与桌面应用开发，乐于把实用的源码和工具沉淀到这里。
 
-<!-- 技术栈图标墙：单行 flex，图标独立加载，避免换行裁切 -->
-<div style="display:flex;flex-wrap:nowrap;justify-content:center;gap:8px;white-space:nowrap;line-height:0">
-  <img src="https://skillicons.dev/icons?i=cs" width="36" height="36" alt="C#" />
-  <img src="https://skillicons.dev/icons?i=dotnet" width="36" height="36" alt=".NET" />
-  <img src="https://skillicons.dev/icons?i=visualstudio" width="36" height="36" alt="VS" />
-  <img src="https://skillicons.dev/icons?i=html" width="36" height="36" alt="HTML" />
-  <img src="https://skillicons.dev/icons?i=css" width="36" height="36" alt="CSS" />
-  <img src="https://skillicons.dev/icons?i=js" width="36" height="36" alt="JS" />
-  <img src="https://skillicons.dev/icons?i=ts" width="36" height="36" alt="TS" />
-  <img src="https://skillicons.dev/icons?i=react" width="36" height="36" alt="React" />
-  <img src="https://skillicons.dev/icons?i=nodejs" width="36" height="36" alt="Node" />
-  <img src="https://skillicons.dev/icons?i=java" width="36" height="36" alt="Java" />
-  <img src="https://skillicons.dev/icons?i=linux" width="36" height="36" alt="Linux" />
-  <img src="https://skillicons.dev/icons?i=docker" width="36" height="36" alt="Docker" />
-  <img src="https://skillicons.dev/icons?i=mysql" width="36" height="36" alt="MySQL" />
-  <img src="https://skillicons.dev/icons?i=nginx" width="36" height="36" alt="Nginx" />
-  <img src="https://skillicons.dev/icons?i=md" width="36" height="36" alt="Markdown" />
-  <img src="https://skillicons.dev/icons?i=androidstudio" width="36" height="36" alt="Android" />
+<!-- 技术栈图标墙：行内居中排列，font-size:0 消除图标间隙，避免换行裁切 -->
+<div align="center" style="font-size:0;line-height:0;white-space:nowrap">
+  <img src="https://skillicons.dev/icons?i=cs" width="36" height="36" style="display:inline-block;margin:0 4px" alt="C#" />
+  <img src="https://skillicons.dev/icons?i=dotnet" width="36" height="36" style="display:inline-block;margin:0 4px" alt=".NET" />
+  <img src="https://skillicons.dev/icons?i=visualstudio" width="36" height="36" style="display:inline-block;margin:0 4px" alt="VS" />
+  <img src="https://skillicons.dev/icons?i=html" width="36" height="36" style="display:inline-block;margin:0 4px" alt="HTML" />
+  <img src="https://skillicons.dev/icons?i=css" width="36" height="36" style="display:inline-block;margin:0 4px" alt="CSS" />
+  <img src="https://skillicons.dev/icons?i=js" width="36" height="36" style="display:inline-block;margin:0 4px" alt="JS" />
+  <img src="https://skillicons.dev/icons?i=ts" width="36" height="36" style="display:inline-block;margin:0 4px" alt="TS" />
+  <img src="https://skillicons.dev/icons?i=react" width="36" height="36" style="display:inline-block;margin:0 4px" alt="React" />
+  <img src="https://skillicons.dev/icons?i=nodejs" width="36" height="36" style="display:inline-block;margin:0 4px" alt="Node" />
+  <img src="https://skillicons.dev/icons?i=java" width="36" height="36" style="display:inline-block;margin:0 4px" alt="Java" />
+  <img src="https://skillicons.dev/icons?i=linux" width="36" height="36" style="display:inline-block;margin:0 4px" alt="Linux" />
+  <img src="https://skillicons.dev/icons?i=docker" width="36" height="36" style="display:inline-block;margin:0 4px" alt="Docker" />
+  <img src="https://skillicons.dev/icons?i=mysql" width="36" height="36" style="display:inline-block;margin:0 4px" alt="MySQL" />
+  <img src="https://skillicons.dev/icons?i=nginx" width="36" height="36" style="display:inline-block;margin:0 4px" alt="Nginx" />
+  <img src="https://skillicons.dev/icons?i=md" width="36" height="36" style="display:inline-block;margin:0 4px" alt="Markdown" />
+  <img src="https://skillicons.dev/icons?i=androidstudio" width="36" height="36" style="display:inline-block;margin:0 4px" alt="Android" />
 </div>
 
 <!-- 统计卡片：国内可达镜像，两栏并排 -->
