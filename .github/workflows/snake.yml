@@ -14,6 +14,9 @@ jobs:
   generate:
     runs-on: ubuntu-latest
     steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
       - name: Generate contribution grid snake SVG
         uses: Platane/snk@v3
         with:
@@ -22,11 +25,3 @@ jobs:
             dist/github-contribution-grid-snake.svg
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-
-      - name: Commit snake SVG
-        run: |
-          git config user.name "lixiaoliyubo"
-          git config user.email "127341626@qq.com"
-          git add dist/github-contribution-grid-snake.svg
-          git commit -m "chore: 更新贡献小蛇 SVG" || echo "no changes"
-          git push
