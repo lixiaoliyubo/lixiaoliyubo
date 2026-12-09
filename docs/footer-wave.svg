@@ -6,8 +6,37 @@
       <stop offset="100%" stop-color="#bf91f3"/>
     </linearGradient>
   </defs>
-  <path fill="url(#waveGrad)" opacity="0.95"
-        d="M0,70 C150,20 300,110 450,70 C600,30 750,110 900,70 C1050,30 1150,90 1200,60 L1200,140 L0,140 Z"/>
-  <path fill="url(#waveGrad)" opacity="0.35"
-        d="M0,95 C160,55 320,130 480,95 C640,60 800,130 960,95 C1080,70 1160,110 1200,85 L1200,140 L0,140 Z"/>
+
+  <!-- 波浪组：左右无缝循环平移，形成流动效果 -->
+  <g>
+    <g>
+      <path fill="url(#waveGrad)" opacity="0.95"
+            d="M0,70 C150,20 300,110 450,70 C600,30 750,110 900,70 C1050,30 1150,90 1200,60 L1200,140 L0,140 Z"/>
+      <animateTransform attributeName="transform" type="translate"
+                        from="0 0" to="-1200 0" dur="6s" repeatCount="indefinite"/>
+    </g>
+    <!-- 复制一层补足平移后露出的空隙 -->
+    <g transform="translate(1200 0)">
+      <path fill="url(#waveGrad)" opacity="0.95"
+            d="M0,70 C150,20 300,110 450,70 C600,30 750,110 900,70 C1050,30 1150,90 1200,60 L1200,140 L0,140 Z"/>
+      <animateTransform attributeName="transform" type="translate"
+                        from="0 0" to="-1200 0" dur="6s" repeatCount="indefinite"/>
+    </g>
+  </g>
+
+  <!-- 上层淡浪，反向慢速漂动 -->
+  <g opacity="0.35">
+    <g>
+      <path fill="url(#waveGrad)"
+            d="M0,95 C160,55 320,130 480,95 C640,60 800,130 960,95 C1080,70 1160,110 1200,85 L1200,140 L0,140 Z"/>
+      <animateTransform attributeName="transform" type="translate"
+                        from="0 0" to="-1200 0" dur="9s" repeatCount="indefinite"/>
+    </g>
+    <g transform="translate(1200 0)">
+      <path fill="url(#waveGrad)"
+            d="M0,95 C160,55 320,130 480,95 C640,60 800,130 960,95 C1080,70 1160,110 1200,85 L1200,140 L0,140 Z"/>
+      <animateTransform attributeName="transform" type="translate"
+                        from="0 0" to="-1200 0" dur="9s" repeatCount="indefinite"/>
+    </g>
+  </g>
 </svg>
