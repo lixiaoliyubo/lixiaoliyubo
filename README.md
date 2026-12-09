@@ -17,14 +17,10 @@
 
 专注工业上位机软件与桌面应用开发，乐于把实用的源码和工具沉淀到这里。
 
-<br/>
-
 <!-- 技术栈图标墙 -->
-<div>
-  <img src="https://skillicons.dev/icons?i=cs,dotnet,visualstudio,html,css,js,ts,react,nodejs,java,linux,docker,mysql,nginx,md,androidstudio" />
+<div style="line-height:0">
+  <img src="https://skillicons.dev/icons?i=cs,dotnet,visualstudio,html,css,js,ts,react,nodejs,java,linux,docker,mysql,nginx,md,androidstudio" width="760" />
 </div>
-
-<br/>
 
 <!-- 统计卡片：国内可达镜像，两栏并排 -->
 <table>
@@ -38,16 +34,12 @@
   </tr>
 </table>
 
-<br/>
-
 <!-- 连续提交打卡（暂时隐藏，需要时取消注释即可）
 <img src="https://dev-stats.mintimate.cn/api/streak?username=lixiaoliyubo&hide_border=true" alt="Streak" />
 -->
 
-<br/>
-
 <!-- 社交链接徽章 -->
-<div>
+<div style="line-height:0">
   <a href="https://github.com/lixiaoliyubo">
     <img src="https://img.shields.io/badge/GitHub-lixiaoliyubo-181717?style=for-the-badge&logo=github" />
   </a>
@@ -59,16 +51,11 @@
   </a>
 </div>
 
-<br/>
-
 <!-- 公众号二维码：把二维码图片上传到仓库后，替换下面 src 路径 -->
-<!-- 例如图片放在仓库 docs/wechat-qr.png，则填 ./docs/wechat-qr.png -->
-<div>
-  <img src="./docs/wechat-qr.png" alt="公众号二维码" width="180" height="180" style="border-radius:16px" />
-  <p>📷 微信扫码关注「阿波技术栈」</p>
+<div style="line-height:0">
+  <img src="./docs/wechat-qr.png" alt="公众号二维码" width="160" height="160" style="border-radius:16px" />
+  <p style="margin:6px 0 0">📷 微信扫码关注「阿波技术栈」</p>
 </div>
-
-<br/>
 
 <!-- 贡献网格小蛇动画（由 Actions 每日自动更新） -->
 <img src="./dist/github-contribution-grid-snake.svg" alt="贡献小蛇" width="100%" />
