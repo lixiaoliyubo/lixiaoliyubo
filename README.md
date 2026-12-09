@@ -19,7 +19,7 @@
 
 <!-- 技术栈图标墙 -->
 <div style="line-height:0">
-  <img src="https://skillicons.dev/icons?i=cs,dotnet,visualstudio,html,css,js,ts,react,nodejs,java,linux,docker,mysql,nginx,md,androidstudio" width="760" />
+  <img src="./docs/tech-icons.svg" alt="技术栈图标" width="640" />
 </div>
 
 <!-- 统计卡片：国内可达镜像，两栏并排 -->
