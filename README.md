@@ -21,7 +21,7 @@
 
 <!-- 技术栈图标墙 -->
 <div>
-  <img src="https://skillicons.dev/icons?i=csharp,dotnet,visualstudio,html,css,js,ts,react,nodejs,linux,docker,sqlite,nginx,md" />
+  <img src="https://skillicons.dev/icons?i=cs,dotnet,visualstudio,html,css,js,ts,react,nodejs,java,linux,docker,mysql,nginx,md,androidstudio" />
 </div>
 
 <br/>
