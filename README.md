@@ -19,7 +19,7 @@
 
 <!-- 技术栈图标墙 -->
 <div style="line-height:0">
-  <img src="./docs/tech-icons.svg" alt="技术栈图标" width="640" />
+  <img src="./docs/tech-icons.svg" alt="技术栈图标" width="620" />
 </div>
 
 <!-- 统计卡片：国内可达镜像，两栏并排 -->
