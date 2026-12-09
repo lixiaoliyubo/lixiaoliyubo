@@ -40,8 +40,9 @@
 
 <br/>
 
-<!-- 连续提交打卡 -->
+<!-- 连续提交打卡（暂时隐藏，需要时取消注释即可）
 <img src="https://dev-stats.mintimate.cn/api/streak?username=lixiaoliyubo&hide_border=true" alt="Streak" />
+-->
 
 <br/>
 
