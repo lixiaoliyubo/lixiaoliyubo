@@ -76,7 +76,7 @@
 
 <!-- 源码交易平台展示区 -->
 <div>
-  <a href="替换为平台首页链接">
+  <a href="https://yuandl.cn">
     <img src="https://img.shields.io/badge/🚀 源动力-源码交易平台-FF6B35?style=for-the-badge" />
   </a>
   <p>精选可直接上手的源码项目 · 桌面应用 / 上位机 / 前端系统</p>
