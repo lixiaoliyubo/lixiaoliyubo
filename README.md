@@ -41,7 +41,7 @@
 <br/>
 
 <!-- 连续提交打卡 -->
-<img src="https://dev-stats.mintimate.cn/api/streak?user=lixiaoliyubo&hide_border=true" alt="Streak" />
+<img src="https://dev-stats.mintimate.cn/api/streak?username=lixiaoliyubo&hide_border=true" alt="Streak" />
 
 <br/>
 
