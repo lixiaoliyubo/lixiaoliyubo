@@ -30,6 +30,7 @@ jobs:
         run: |
           git config user.name "lixiaoliyubo"
           git config user.email "127341626@qq.com"
+          git pull --rebase origin main
           git add dist/github-contribution-grid-snake.svg
           git commit -m "chore: 更新贡献小蛇 SVG" || echo "no changes"
           git push
